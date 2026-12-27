@@ -49,3 +49,5 @@ The purpose of this portfolio is to organize, maintain, and present my laborator
 **Muhammad Ali Kazmi**  
 BS Cyber Security  
 2026
+## Submission Status
+Lab files uploaded for MS Word, MS Excel, and Snap Programming.
